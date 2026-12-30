@@ -81,7 +81,7 @@ export function formatText(text: string, format: TextFormat): string {
       return text
         .toLowerCase()
         .split(' ')
-        .map((word: string) => word.charAt(0).toUpperCase() + word.slice(1))
+        .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
         .join(' ');
   }
 }
@@ -92,4 +92,4 @@ export function removeChar(text: string, char: string): string {
 }
 
 // Задание №10 — фильтрация массива: только совершеннолетние
-export const adultUsers: IUser[] = users.filter((user: IUser) => user.age >= 18);
+export const adultUsers: IUser[] = users.filter((user) => user.age >= 18);
